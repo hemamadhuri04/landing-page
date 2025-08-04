@@ -1,0 +1,173 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+  <meta charset="UTF-8" />
+  <meta name="viewport" content="width=device-width, initial-scale=1.0"/>
+  <title>Innovative Product Landing Page</title>
+  <style>
+    * {
+      margin: 0;
+      padding: 0;
+      box-sizing: border-box;
+    }
+
+    body {
+      font-family: "Arial", sans-serif;
+      background: linear-gradient(to bottom, #e9f4e5, #d2e6c9);
+      color: #333;
+    }
+
+    .hero {
+      padding: 40px;
+    }
+
+    .container {
+      display: flex;
+      flex-wrap: wrap;
+      justify-content: space-between;
+    }
+
+    .left-column {
+      flex: 1 1 50%;
+      padding-right: 30px;
+    }
+
+    .right-column {
+      flex: 1 1 40%;
+      background: white;
+      padding: 30px;
+      border-radius: 8px;
+      box-shadow: 0 4px 20px rgba(0, 0, 0, 0.1);
+    }
+
+    .tagline {
+      color: #e4572e;
+      background: #fcd9c1;
+      padding: 10px;
+      display: inline-block;
+      font-weight: bold;
+      margin-bottom: 20px;
+    }
+
+    .description {
+      font-size: 16px;
+      margin-bottom: 20px;
+    }
+
+    .features-box h3 {
+      margin-bottom: 10px;
+      color: #2e7d32;
+    }
+
+    .features {
+      list-style: none;
+      margin-left: 0;
+      padding-left: 0;
+    }
+
+    .features li {
+      padding: 8px 0;
+      font-size: 16px;
+    }
+
+    .product-img {
+      margin-top: 30px;
+      max-width: 100%;
+      height: auto;
+    }
+
+    .form-box h3 {
+      color: #e4572e;
+      margin-bottom: 10px;
+    }
+
+    .form-box p {
+      font-size: 14px;
+      margin-bottom: 20px;
+    }
+
+    form input {
+      display: block;
+      width: 100%;
+      margin-bottom: 15px;
+      padding: 10px;
+      font-size: 14px;
+      border: 1px solid #ccc;
+      border-radius: 4px;
+    }
+
+    form button {
+      background-color: #2e7d32;
+      color: white;
+      border: none;
+      padding: 12px;
+      font-size: 16px;
+      border-radius: 4px;
+      cursor: pointer;
+      width: 100%;
+    }
+
+    form button:hover {
+      background-color: #1b5e20;
+    }
+
+    @media (max-width: 768px) {
+      .container {
+        flex-direction: column;
+      }
+
+      .left-column,
+      .right-column {
+        flex: 1 1 100%;
+        padding-right: 0;
+        margin-bottom: 30px;
+      }
+    }
+  </style>
+</head>
+<body>
+  <section class="hero">
+    <div class="container">
+      <div class="left-column">
+        <h2 class="tagline">RESULTS IN ONLY 4 WEEKS</h2>
+        <p class="description">
+          Donec sed dictum felis. Vivamus a odio quis metus bibendum pharetra. Ut quis luctus eros. Ut ac tortor et neque consequat suscipit.
+        </p>
+
+        <div class="features-box">
+          <h3>WHAT THE PRODUCT DOES</h3>
+          <ul class="features">
+            <li>✅ Lorem ipsum dolor sit amet</li>
+            <li>✅ Aenean laoreet metus ligula malesuada</li>
+            <li>✅ Vulputate lacus sollicitudin</li>
+          </ul>
+        </div>
+
+        <img src="https://via.placeholder.com/150x350?text=Product" alt="Product Image" class="product-img" />
+      </div>
+
+      <div class="right-column">
+        <div class="form-box">
+          <h3>INTERESTED IN OUR PRODUCT?</h3>
+          <p>Let us walk you through our innovative product and let us give you the opportunity to try it for free.</p>
+          <form id="leadForm">
+            <input type="text" name="fullname" placeholder="Full Name *" required />
+            <input type="email" name="email" placeholder="Email *" required />
+            <input type="tel" name="phone" placeholder="Phone Number *" required />
+            <input type="text" name="zip" placeholder="ZIP Code" />
+            <button type="submit">SUBMIT</button>
+          </form>
+        </div>
+      </div>
+    </div>
+  </section>
+
+  <script>
+    document.getElementById("leadForm").addEventListener("submit", function (e) {
+      e.preventDefault();
+      alert("Thank you for your interest! We'll be in touch shortly.");
+      this.reset();
+    });
+  </script>
+</body>
+</html>
